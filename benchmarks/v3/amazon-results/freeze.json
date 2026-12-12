@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "cuts": [
+      1536025701100,
+      1575732882262,
+      1625584506366,
+      1660500019744
+    ],
+    "val": 1200,
+    "test_windows": [
+      2500,
+      2500
+    ],
+    "excluded_prior_test_users": 12821,
+    "selection_sha256": [
+      "6384fd7642f48e0f46ebeaba0288e381d274aa44873c2ee6085a670f9225e32d",
+      "7b21b0306c7e64bb91ebf201a0af40d359cb401442fb7c4b4b6e87c248c910dc",
+      "cc6e978ba384f581e0fd2c8ac77c702953bf7beea13cb3b7c55950d788a72269"
+    ]
+  },
+  "validation_selected": {
+    "bpr": {
+      "dim": 32,
+      "lr": 0.035
+    },
+    "lightgcn": {
+      "dim": 64,
+      "lr": 0.035
+    }
+  },
+  "source_sha256": {
+    "collab_v3.py": "3fcf8eae24095538caab38a7dd73bad7290d7465ca0c182d3ec29292a71b89c0",
+    "eval_v3.py": "ac6a29f28d605003c79c328e5b7e65a868a88ec11516dada43b9619694d4215e",
+    "movielens_v3.py": "3dc4b498d2220c263bd29b52ffa2c4afdcdcd8d02ba3f6749b936fac3905306f",
+    "seq_v3.py": "2515262854ffd1c12078c438dd7c94a706dddff216f993f08a98226a40b8fc6b"
+  }
+}

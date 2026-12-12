@@ -1,0 +1,7 @@
+{
+  "scope": "same conventional per-user timing as V4; fresh users excluded from V3/V4 tests; no global temporal claim",
+  "test_n": 768,
+  "excluded_users": 5218,
+  "test_sha256": "4b533299cb5b81b3d16e48f5beb0f0a54d703e260c47ce6746ac466e0efb372d",
+  "validation_n": 2000
+}

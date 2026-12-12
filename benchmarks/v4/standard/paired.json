@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "sasrec": {
+      "all": {
+        "n": 4000,
+        "recall@10": 0.18425,
+        "recall@50": 0.4275,
+        "recall@100": 0.55775,
+        "ndcg@10": 0.09699791776665188,
+        "mrr@10": 0.0707189484126984,
+        "coverage@10": 1363
+      }
+    },
+    "ease_observed_history": {
+      "all": {
+        "n": 4000,
+        "recall@10": 0.101,
+        "recall@50": 0.3035,
+        "recall@100": 0.438,
+        "ndcg@10": 0.04881300192339278,
+        "mrr@10": 0.03317271825396825,
+        "coverage@10": 867
+      }
+    }
+  },
+  "paired_sasrec_vs_ease": {
+    "delta_ndcg10": 0.0481849158432591,
+    "paired_bootstrap95": [
+      0.040753607539897624,
+      0.05583888371655946
+    ],
+    "trials": 2000,
+    "unit": "one query per user"
+  },
+  "checkpoint_sha256": "f35e9d3a4ef64663144d4f313b8ec2d7697f18731fcec72cafbdb406c9373a7c"
+}

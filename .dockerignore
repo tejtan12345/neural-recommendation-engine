@@ -1,0 +1,6 @@
+.git
+benchmarks
+docs
+work
+artifacts
+**/__pycache__

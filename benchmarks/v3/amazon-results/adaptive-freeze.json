@@ -1,0 +1,19 @@
+{
+  "scope": "post-V3 diagnostic; further user-disjoint test; lane choice per history bin solely validation",
+  "chosen": [
+    "pop",
+    "pop",
+    "pop",
+    "pop_cf"
+  ],
+  "test_n": [
+    1500,
+    850
+  ],
+  "excluded_users": 17821,
+  "selection_sha256": [
+    "38ed66f0d336dc5cd6f568367c19b1843f0d9355deb546a2fd91075df7ae4ee6",
+    "cfb5e7b94d9e3d5de0b7f0718988217100d2bd3f5575bbccafb8031098f6fdae"
+  ],
+  "code_sha256": "8e41769e41d9e15591eb992ae439fcf538366d31c7d2e14a03f8618c1ce203aa"
+}

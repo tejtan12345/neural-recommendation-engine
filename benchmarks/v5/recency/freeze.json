@@ -1,0 +1,33 @@
+{
+  "manifest": {
+    "scope": "strict global Musical Instruments; additional previously unassessed users; 90% training snapshot, same two test windows",
+    "test_n": [
+      1200,
+      1200
+    ],
+    "excluded": 7000,
+    "selection_sha256": [
+      "4e2c8299e6c3a65f53150250088060cbcbad22fcbe637fe8094da1b21d98bc78",
+      "55e2294192019aa6c29d256ea7ca535215415b0b8e03eff6c39af833cb7a57b5",
+      "12a00345df939e17e9808f5287c92bc00df1e90a15834d8245145fc38654de18"
+    ]
+  },
+  "trials": {
+    "0": {
+      "ndcg10": 0.011383196800505008,
+      "loss": [
+        7.4368323188717085,
+        7.251619157144579
+      ]
+    },
+    "365": {
+      "ndcg10": 0.014857271592281627,
+      "loss": [
+        7.424923108795942,
+        7.1354306956469005
+      ]
+    }
+  },
+  "selected": "365",
+  "source_sha256": "9b93e27bd84f9e6d9c307c26de539badece4c4d33d58578c4f159679e2e100a7"
+}

@@ -1,0 +1,2 @@
+# ADR 002 — Two-tower retrieval plus causal hybrid ranker
+Learn 64-d user and item vectors from scratch with in-batch contrastive loss; metadata features offer unknown item fallback. Preserve standalone baselines. Rolling popularity proved stronger than the neural tower under long time drift, so combine neural, content, and rolling popularity with RRF and a separately trained XGBoost ranker. This is intentionally a pragmatic ensemble rather than a claim of neural superiority.

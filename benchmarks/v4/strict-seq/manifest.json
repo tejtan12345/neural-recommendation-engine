@@ -1,0 +1,13 @@
+{
+  "scope": "additional user-disjoint Musical Instruments test; corrected SASRec sampled-catalog objective; static 90% snapshot for both windows",
+  "n": [
+    1500,
+    1500
+  ],
+  "excluded": 4000,
+  "selection_sha256": [
+    "2a02b0af56509e6f6e5bdd537fbfe34d81d97712c683e88d409941d0094d3369",
+    "bf52c588498ca882389e52200869e7f6212d038ea7ab23247b971f810f2f480d",
+    "cee07dddc81e477b40c5339176ff5b7fe1398d972e426110600b71196066507e"
+  ]
+}

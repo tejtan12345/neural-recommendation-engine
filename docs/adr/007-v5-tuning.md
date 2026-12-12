@@ -1,0 +1,3 @@
+# ADR 007 — Incremental V5 model tuning and recommendation serving
+
+Tune the verified V4 checkpoint on its existing development set rather than replacing the working model. Use remaining test users never evaluated in V3/V4, and compare the frozen V4 checkpoint on identical queries. Train reranker only on development users; retain neural fallback if reranker fails validation. Cold teacher fits only warm item factors and evaluates test targets unseen in training and absent from development target IDs. Store all negative/inconclusive results. Serve the tuned standalone model by actual movie history with explicit popularity fallback; do not imply that the experimental hybrid or cold-item lane has shipped.

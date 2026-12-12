@@ -1,0 +1,9 @@
+{
+  "scope": "per-user chronological last-two-distinct-timestamps; cross-user future events may be in training; NOT global causal benchmark; V3 test users excluded from V4 evaluation",
+  "train_events": 556235,
+  "validation": 2000,
+  "test": 4000,
+  "excluded_prior_test_users": 1218,
+  "test_sha256": "1ab3fb3490f5afef68520b53eb9442f7469af3a687988a922b0f9101ba0f7eb3",
+  "cold_targets": 2
+}

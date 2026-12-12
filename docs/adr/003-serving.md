@@ -1,0 +1,2 @@
+# ADR 003 — Exact filtering and indexed temporal features
+Use exact vector retrieval for reproducible full eligible-catalog offline ranking, FAISS exact online with exact fallback after filtering, and separately benchmark HNSW approximation. Use immutable temporal event arrays and precompute causal popularity candidates for allowed replay events; binary-search item event times for rolling ranker features. Compared with per-request sorting, indexed feature lookup reduces repeated work while preserving parity. No online customer identity or cross-service state.

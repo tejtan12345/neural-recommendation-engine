@@ -1,0 +1,159 @@
+{
+  "selected_length": 20,
+  "windows": [
+    {
+      "cutoff": 977938855000,
+      "n": 915,
+      "metrics": {
+        "session_transformer": {
+          "all": {
+            "n": 915,
+            "recall@10": 0.0,
+            "recall@50": 0.001092896174863388,
+            "recall@100": 0.00546448087431694,
+            "ndcg@10": 0.0,
+            "mrr@10": 0.0,
+            "coverage@10": 51
+          },
+          "warm_items": {
+            "n": 915,
+            "recall@10": 0.0,
+            "recall@50": 0.001092896174863388,
+            "recall@100": 0.00546448087431694,
+            "ndcg@10": 0.0,
+            "mrr@10": 0.0,
+            "coverage@10": 51
+          },
+          "cold_items": {
+            "n": 0
+          },
+          "history": {
+            "zero": {
+              "n": 57,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 10
+            },
+            "1-3": {
+              "n": 14,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 23
+            },
+            "4-10": {
+              "n": 41,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.024390243902439025,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 23
+            },
+            "11+": {
+              "n": 803,
+              "recall@10": 0.0,
+              "recall@50": 0.0012453300124533001,
+              "recall@100": 0.0049813200498132005,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 42
+            }
+          }
+        }
+      },
+      "training": {
+        "loss": [
+          6.6092163223331255,
+          6.218176651809175,
+          6.002684124445511
+        ],
+        "epochs": 3,
+        "targets_per_epoch": 30000,
+        "history_length": 20
+      }
+    },
+    {
+      "cutoff": 990923226000,
+      "n": 303,
+      "metrics": {
+        "session_transformer": {
+          "all": {
+            "n": 303,
+            "recall@10": 0.0,
+            "recall@50": 0.0,
+            "recall@100": 0.0033003300330033004,
+            "ndcg@10": 0.0,
+            "mrr@10": 0.0,
+            "coverage@10": 43
+          },
+          "warm_items": {
+            "n": 303,
+            "recall@10": 0.0,
+            "recall@50": 0.0,
+            "recall@100": 0.0033003300330033004,
+            "ndcg@10": 0.0,
+            "mrr@10": 0.0,
+            "coverage@10": 43
+          },
+          "cold_items": {
+            "n": 0
+          },
+          "history": {
+            "zero": {
+              "n": 6,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 10
+            },
+            "1-3": {
+              "n": 12,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 18
+            },
+            "4-10": {
+              "n": 22,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 19
+            },
+            "11+": {
+              "n": 263,
+              "recall@10": 0.0,
+              "recall@50": 0.0,
+              "recall@100": 0.0038022813688212928,
+              "ndcg@10": 0.0,
+              "mrr@10": 0.0,
+              "coverage@10": 32
+            }
+          }
+        }
+      },
+      "training": {
+        "loss": [
+          6.603334669339454,
+          6.215623649500184,
+          6.011311862428309
+        ],
+        "epochs": 3,
+        "targets_per_epoch": 30000,
+        "history_length": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "v3": {
+    "initial_loss": 6.293082237243652,
+    "final_loss": 0.6650546193122864,
+    "initial_grad_norm": 6.2404255867004395,
+    "last_grad_norm": 2.125572919845581,
+    "train_recall10": 1.0,
+    "mean_offdiag_user_cosine": 0.04217545688152313,
+    "steps": 200
+  },
+  "v4": {
+    "initial_loss": 4.868671417236328,
+    "final_loss": 0.016786551102995872,
+    "initial_grad_norm": 1.0107848644256592,
+    "last_grad_norm": 0.02280719205737114,
+    "train_recall10": 1.0,
+    "mean_offdiag_user_cosine": 0.034625303000211716,
+    "steps": 200
+  }
+}

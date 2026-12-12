@@ -1,0 +1,41 @@
+{
+  "scope": "80/5/5/10 global chronological split; no users assessed in V1 main/cold test samples; warm-user and separate cold-user cohorts; same V1 dataset, not a new external dataset",
+  "cutoffs_ms": [
+    1575732882262,
+    1598638133342,
+    1625584506366
+  ],
+  "split_counts": {
+    "0": 523893,
+    "1": 32743,
+    "2": 32744,
+    "3": 65487
+  },
+  "eligible": {
+    "ranker": 12132,
+    "val": 10665,
+    "test": 7695,
+    "test_cold_user": 6911
+  },
+  "selected": {
+    "ranker": 5000,
+    "val": 3000,
+    "test": 5000,
+    "test_cold_user": 2000
+  },
+  "cold_items": {
+    "ranker": 621,
+    "val": 1197,
+    "test": 3165,
+    "test_cold_user": 1303
+  },
+  "v1_test_user_exclusions": 5821,
+  "train_items": 20355,
+  "train_users": 84278,
+  "selection_sha256": {
+    "ranker": "ad53d73a89754af65d9f3aafec7b17c953d526c68cf274043da741149c8052b9",
+    "val": "0bb2e4b6c636ac606a64429c3c4210b43d84937b8b436f858093bf465ddab382",
+    "test": "1fd297201ad0ff0e31fdab8de97b37b227da488436e61387c505e414ad60444a",
+    "test_cold_user": "930c72170a868f6f85eeb2c7158daec25823aec070595abb863787a60733bbae"
+  }
+}

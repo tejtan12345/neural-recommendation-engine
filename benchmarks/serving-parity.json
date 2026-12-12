@@ -1,0 +1,6 @@
+{
+  "scope": "32 validation replay queries, compare local HTTP serving against frozen offline ranker; no test targets used",
+  "n": 32,
+  "exact_order_matches": 32,
+  "mean_top10_overlap": 1.0
+}

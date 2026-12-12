@@ -1,0 +1,23 @@
+{
+  "selection": "ID-dropout model selected as cold-start-capable architecture before test; epoch by validation NDCG; RRF candidate width 200 selected over 100 by validation NDCG; no test metrics used",
+  "test_queries": 5000,
+  "source_sha256": {
+    "src/recsys/baselines.py": "f690269b9c3f0a35a71788d9e46be8f4367253445b3b366f221c093145543e2c",
+    "src/recsys/data.py": "8bb7b94ffefde06df018fff432a1fbdd4027c95ce27cf663d55aded097409adc",
+    "src/recsys/embeddings.py": "56d670caec18286f099b9ba8fa09005147ed9a71fc64558ab79585049fd7e647",
+    "src/recsys/evaluate.py": "1cc42fc7cebf06b8c41a655c2a7494df51832c55f00d6b912cc321bab79be16a",
+    "src/recsys/model.py": "b7cd52b2d7f1a7c558479d768343cca04d1377e46206a4b8f9cc03e8c5178a0c",
+    "src/recsys/ranking.py": "588de6c6f5b53606172439b8b7ce795b8ca91dbd78c4dd3c96f31cbd869d1daf",
+    "src/recsys/train.py": "5fbfbddd9bd5b7f73de8ae13ec46d25993c94a6e50e965a867d2d90238eae3ab",
+    "src/recsys/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "asset-lock.json": "0ac6f0daa65dcd1fd5e9a90442f9adb0dd22b7c274f1450e1e6a8f83e1041691",
+    "benchmarks/split-manifest.json": "daa22aa52596bd4689265e0e69a1c2c5f61f19de443269af09269971b98dd6ae"
+  },
+  "trained_artifact_sha256": {
+    "prepared/events.npz": "1812f70b1a5fed2cd9f27d54f7f6e027f042f2b83973872cae655c99fe6ff97f",
+    "prepared/text.npy": "8c076e1a7c6ab3478e46954283b23045f9d419a54d24bdfc6d29422b33031c71",
+    "model/model.pt": "891a22d64ccc42e6428533cdeb8db373262d123d4434b61c289b96a98a0d2947",
+    "no-dropout/model.pt": "ae06156e748c9d71492a0d7b1bf0ea03a9bb1a9e2b13680c6440ac7573c2ccf3",
+    "ranker200/ranker.json": "bc0199f822537e7a95996103393c1dbe917ffd33740978fcee3741674ea6879a"
+  }
+}

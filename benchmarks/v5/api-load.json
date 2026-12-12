@@ -1,0 +1,11 @@
+{
+  "scope": "local HTTP, arbitrary MovieLens history inputs, ONNX raw neural inference plus ranking, no response cache",
+  "n": 100,
+  "workers": 4,
+  "success": 100,
+  "ten_results": 100,
+  "rps": 233.48512979942066,
+  "client_p50_ms": 14.659200000096462,
+  "client_p99_ms": 31.867556997713134,
+  "empty_history_mode": "popularity"
+}

@@ -1,0 +1,14 @@
+{
+  "tracking": "local file store; benchmark JSONs logged as artifacts, no raw dataset or user identifiers",
+  "runs": {
+    "two-tower-id-dropout-training": "a0975b6ffa1c4536ac547d3e0986a5e7",
+    "two-tower-no-dropout-training": "fae724d9ae3e48fc903ed500076cc8b5",
+    "ranker100-val": "d8c117676b0d45cab20f6314b61dbf08",
+    "ranker200-val": "0b959d848dfc47abab5d2b94edfebccb",
+    "final-test": "677ada4cdf844d81b5c760b9ea4fb0ef",
+    "baselines-test": "337ba2714db646eea30f6212cec545d1",
+    "systems": "92f1391778764a408de4b050fb239e0f",
+    "api-load": "41fdc40a107e4e42bab47ee31aaf7360",
+    "api-load-initial": "2f31cebd526b4c4eafdfab216a82b547"
+  }
+}

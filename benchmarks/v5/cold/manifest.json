@@ -1,0 +1,11 @@
+{
+  "scope": "cold-only retrieval among items never observed before 80% train cutoff; metadata static snapshot; test target item IDs disjoint from dev target IDs; exclude prior V1-V3 test users; actual product availability approximated by first positive review",
+  "train_cutoff": 1575732882262,
+  "warm_items": 20355,
+  "cold_items": 5230,
+  "dev_n": 2000,
+  "test_n": 220,
+  "test_distinct_items": 188,
+  "excluded_users": 20171,
+  "test_sha256": "ec380aa96cab2a20b4a6ba324741ec93e1b69859e2aa0cdeb5ba49e9e40d79c0"
+}

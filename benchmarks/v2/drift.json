@@ -1,0 +1,29 @@
+{
+  "scope": "offline monitoring, item-frequency Jensen-Shannon divergence and cold event cohort drift; not an online monitoring service",
+  "windows": {
+    "train": {
+      "events": 523893,
+      "unique_items": 20355,
+      "cold_item_event_fraction": 0.0,
+      "item_frequency_js_divergence_bits_vs_train": 0.0
+    },
+    "ranker": {
+      "events": 32743,
+      "unique_items": 7395,
+      "cold_item_event_fraction": 0.15307088538008123,
+      "item_frequency_js_divergence_bits_vs_train": 0.558824094467572
+    },
+    "validation": {
+      "events": 32744,
+      "unique_items": 7867,
+      "cold_item_event_fraction": 0.3922550696310774,
+      "item_frequency_js_divergence_bits_vs_train": 0.6353762777801735
+    },
+    "test_period": {
+      "events": 65487,
+      "unique_items": 10253,
+      "cold_item_event_fraction": 0.6918625070624704,
+      "item_frequency_js_divergence_bits_vs_train": 0.7477333221667715
+    }
+  }
+}

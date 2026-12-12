@@ -1,0 +1,622 @@
+{
+  "scope": "local loopback replay recommendation API; warm process, no response cache, includes ONNX + FAISS + causal rolling stats + XGBoost",
+  "requests": 100,
+  "workers": 4,
+  "successful": 100,
+  "ten_results": 100,
+  "exact_fallbacks": 0,
+  "rps": 5.527202786271164,
+  "wall_seconds": 18.09233419992961,
+  "client_ms": {
+    "p50": 713.6250500334427,
+    "p95": 813.954804930836,
+    "p99": 904.2385609471241
+  },
+  "server_ms": {
+    "p50": 699.9278500443324,
+    "p95": 795.6887300708331,
+    "p99": 893.524845824577
+  },
+  "rows": [
+    {
+      "client_ms": 897.6048999466002,
+      "server_ms": 883.6727000307292,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 903.8428999483585,
+      "server_ms": 893.2617998216301,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 943.4089998248965,
+      "server_ms": 919.5664001163095,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 842.061499832198,
+      "server_ms": 832.0031999610364,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 711.2277999985963,
+      "server_ms": 705.9430000372231,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 678.0606999527663,
+      "server_ms": 669.4859000854194,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 770.2015000395477,
+      "server_ms": 760.5779999867082,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 794.5848999079317,
+      "server_ms": 787.5159999821335,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 682.3967001400888,
+      "server_ms": 676.4721001964062,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 662.716899998486,
+      "server_ms": 656.2465999741107,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 798.9926000591367,
+      "server_ms": 776.6189000103623,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 701.7157999798656,
+      "server_ms": 682.5104001909494,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 655.001699924469,
+      "server_ms": 648.8443000707775,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 715.3713000006974,
+      "server_ms": 699.4974000845104,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 663.230000063777,
+      "server_ms": 657.5167002156377,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 703.2948001287878,
+      "server_ms": 687.6058999914676,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 786.0586000606418,
+      "server_ms": 779.9122000578791,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 699.5926999952644,
+      "server_ms": 693.9991000108421,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 699.0303001366556,
+      "server_ms": 692.5998998340219,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 734.3713999725878,
+      "server_ms": 714.1994999255985,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 749.0736998151988,
+      "server_ms": 743.6408000066876,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 724.3645000271499,
+      "server_ms": 718.2695001829416,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 700.6089000497013,
+      "server_ms": 694.8593999259174,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 741.5436001028866,
+      "server_ms": 735.9736999496818,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 738.1982000079006,
+      "server_ms": 731.1070000287145,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 701.4407999813557,
+      "server_ms": 694.6570000145584,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 707.6097999233752,
+      "server_ms": 702.8854000382125,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 721.7334001325071,
+      "server_ms": 704.6287001576275,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 737.473800079897,
+      "server_ms": 731.4023000653833,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 765.1370000094175,
+      "server_ms": 738.1786000914872,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 748.1017000973225,
+      "server_ms": 742.0227001421154,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 716.4765999186784,
+      "server_ms": 710.7886001467705,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 703.2186998985708,
+      "server_ms": 696.913099847734,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 714.010399999097,
+      "server_ms": 684.7465999890119,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 730.1270000170916,
+      "server_ms": 708.0756998620927,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 769.4196999073029,
+      "server_ms": 764.3007000442594,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 813.7592999264598,
+      "server_ms": 789.3115000333637,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 723.7118999473751,
+      "server_ms": 717.7558999974281,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 741.8657999951392,
+      "server_ms": 727.5779999326915,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 804.867499973625,
+      "server_ms": 784.3518001027405,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 745.5545000266284,
+      "server_ms": 739.2434000503272,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 799.0360998082906,
+      "server_ms": 792.0313999056816,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 673.3021000400186,
+      "server_ms": 655.4310999345034,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 761.1672000493854,
+      "server_ms": 740.2556000743061,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 775.9382999502122,
+      "server_ms": 747.775400057435,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 774.534999858588,
+      "server_ms": 753.5159999970347,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 690.4076000209898,
+      "server_ms": 679.7978999093175,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 665.9351999405771,
+      "server_ms": 659.6997999586165,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 817.6694000139832,
+      "server_ms": 797.6615000516176,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 805.5590000003576,
+      "server_ms": 795.5849000718445,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 784.3353999778628,
+      "server_ms": 776.2374000158161,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 745.7921002060175,
+      "server_ms": 739.5479998085648,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 651.9893000368029,
+      "server_ms": 640.8285999204963,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 675.8245001547039,
+      "server_ms": 668.7989998608828,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 645.8378001116216,
+      "server_ms": 639.168499968946,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 614.3803000450134,
+      "server_ms": 608.4912000223994,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 692.5766000058502,
+      "server_ms": 685.1883002091199,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 720.4470001161098,
+      "server_ms": 713.9323998708278,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 682.8483999706805,
+      "server_ms": 676.835099933669,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 684.3723999336362,
+      "server_ms": 678.6615001037717,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 711.0255998559296,
+      "server_ms": 705.022299895063,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 640.6630000565201,
+      "server_ms": 631.8675999063998,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 697.080499958247,
+      "server_ms": 691.7465999722481,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 668.1337000336498,
+      "server_ms": 643.814800074324,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 773.2161998283118,
+      "server_ms": 767.3255999106914,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 749.8399000614882,
+      "server_ms": 733.1397000234574,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 762.6330000348389,
+      "server_ms": 753.8848000112921,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 702.8229001443833,
+      "server_ms": 696.3055001106113,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 730.5073998868465,
+      "server_ms": 724.3460000026971,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 741.3378998171538,
+      "server_ms": 737.0307000819594,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 706.7428000736982,
+      "server_ms": 699.3822001386434,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 681.0630999971181,
+      "server_ms": 673.4702999237925,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 651.7755000386387,
+      "server_ms": 638.5305000003427,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 742.6241999492049,
+      "server_ms": 714.2880999017507,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 676.631499780342,
+      "server_ms": 663.9154001604766,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 668.4220999013633,
+      "server_ms": 662.1236000210047,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 713.8541000895202,
+      "server_ms": 694.4641000591218,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 708.2638998981565,
+      "server_ms": 700.3583000041544,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 719.277799827978,
+      "server_ms": 697.8558001574129,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 750.7988000288606,
+      "server_ms": 731.2329998239875,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 735.1772000547498,
+      "server_ms": 721.6481999494135,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 671.5885999146849,
+      "server_ms": 662.540800170973,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 664.7371998988092,
+      "server_ms": 645.261799916625,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 658.1163997761905,
+      "server_ms": 650.9377001784742,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 738.4230000898242,
+      "server_ms": 722.0077000092715,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 697.6952999830246,
+      "server_ms": 679.1391998995095,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 720.9578999318182,
+      "server_ms": 691.3519999943674,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 713.3959999773651,
+      "server_ms": 706.7338998895139,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 697.4067999981344,
+      "server_ms": 690.2763999532908,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 702.1364001557231,
+      "server_ms": 681.0971000231802,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 662.9703000653535,
+      "server_ms": 646.6995000373572,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 742.2932998742908,
+      "server_ms": 719.5964001584798,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 653.9223999716341,
+      "server_ms": 646.8700999394059,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 685.4073000140488,
+      "server_ms": 678.1311999075115,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 702.3487000260502,
+      "server_ms": 695.0437000487,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 646.3919000234455,
+      "server_ms": 629.9145999364555,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 644.9567000381649,
+      "server_ms": 639.8157000076026,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 723.9974997937679,
+      "server_ms": 718.6479000374675,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 682.025299873203,
+      "server_ms": 665.9379000775516,
+      "count": 10,
+      "exact_fallback": false
+    },
+    {
+      "client_ms": 622.5143999326974,
+      "server_ms": 616.6254000272602,
+      "count": 10,
+      "exact_fallback": false
+    }
+  ]
+}

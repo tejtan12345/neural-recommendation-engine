@@ -1,0 +1,25 @@
+{
+  "chosen": "xgb-3-80",
+  "best_dev": 0.11532070014977223,
+  "dev_trials": [
+    {
+      "depth": 3,
+      "trees": 80,
+      "ndcg10": 0.11532070014977223
+    },
+    {
+      "depth": 4,
+      "trees": 100,
+      "ndcg10": 0.10832184836642685
+    },
+    {
+      "depth": 5,
+      "trees": 120,
+      "ndcg10": 0.10135290756388354
+    }
+  ],
+  "ranker_train": 3000,
+  "ranker_dev": 1000,
+  "test": 768,
+  "source_sha256": "332028bfda1a794f757bf03fc07e3312f7e441d652df32c681ff67047d5b74d6"
+}

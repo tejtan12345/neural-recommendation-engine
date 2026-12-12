@@ -1,0 +1,3 @@
+# ADR 006 — Model-quality recovery and protocol separation
+
+The V3 history-only Transformer failed held-out ranking despite learning a synthetic tiny batch. V4 tests a bundled change in initialization, tied item logits, normalization, dropout and catalog objective under matched sampled development budgets. Conventional per-user holdout is explicitly separate from strict global chronology: cross-user later interactions can enter train. Use matched observed-history EASE and ALS controls, paired bootstrap and an independently downloaded strict Amazon category; do not compare scores across protocols as improvements. Keep V2 HTTP serving rather than equating conventional model quality with production readiness.

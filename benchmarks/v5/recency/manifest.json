@@ -1,0 +1,13 @@
+{
+  "scope": "strict global Musical Instruments; additional previously unassessed users; 90% training snapshot, same two test windows",
+  "test_n": [
+    1200,
+    1200
+  ],
+  "excluded": 7000,
+  "selection_sha256": [
+    "4e2c8299e6c3a65f53150250088060cbcbad22fcbe637fe8094da1b21d98bc78",
+    "55e2294192019aa6c29d256ea7ca535215415b0b8e03eff6c39af833cb7a57b5",
+    "12a00345df939e17e9808f5287c92bc00df1e90a15834d8245145fc38654de18"
+  ]
+}

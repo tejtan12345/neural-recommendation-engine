@@ -1,0 +1,63 @@
+{
+  "scope": "same test rows; update EASE/ALS user representation using all observed pre-target history, including prior validation events, just as SASRec receives observed history; fixed trained item model",
+  "metrics": {
+    "ease_observed_history": {
+      "all": {
+        "n": 4000,
+        "recall@10": 0.101,
+        "recall@50": 0.3035,
+        "recall@100": 0.438,
+        "ndcg@10": 0.04881300192339278,
+        "mrr@10": 0.03317271825396825,
+        "coverage@10": 867
+      },
+      "warm_items": {
+        "n": 3998,
+        "recall@10": 0.10105052526263132,
+        "recall@50": 0.3036518259129565,
+        "recall@100": 0.4382191095547774,
+        "ndcg@10": 0.04883742063370964,
+        "mrr@10": 0.033189312910423464,
+        "coverage@10": 867
+      },
+      "cold_items": {
+        "n": 2,
+        "recall@10": 0.0,
+        "recall@50": 0.0,
+        "recall@100": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "coverage@10": 20
+      }
+    },
+    "als_observed_history": {
+      "all": {
+        "n": 4000,
+        "recall@10": 0.084,
+        "recall@50": 0.29,
+        "recall@100": 0.4325,
+        "ndcg@10": 0.041032442728201286,
+        "mrr@10": 0.02831111111111111,
+        "coverage@10": 1387
+      },
+      "warm_items": {
+        "n": 3998,
+        "recall@10": 0.08404202101050526,
+        "recall@50": 0.29014507253626814,
+        "recall@100": 0.43271635817908954,
+        "ndcg@10": 0.0410529692128077,
+        "mrr@10": 0.028325273747985102,
+        "coverage@10": 1387
+      },
+      "cold_items": {
+        "n": 2,
+        "recall@10": 0.0,
+        "recall@50": 0.0,
+        "recall@100": 0.0,
+        "ndcg@10": 0.0,
+        "mrr@10": 0.0,
+        "coverage@10": 20
+      }
+    }
+  }
+}

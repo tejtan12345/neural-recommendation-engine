@@ -1,0 +1,65 @@
+{
+  "model": "V2 causal Transformer + semantic hard-negative training",
+  "onnx": {
+    "user": {
+      "max_abs_error": 8.940696716308594e-08,
+      "batch_size": 32,
+      "latency": {
+        "p50_ms": 1.592750078998506,
+        "p95_ms": 2.360859990585595,
+        "p99_ms": 2.8973589651286664
+      },
+      "bytes": 19092661
+    },
+    "item": {
+      "max_abs_error": 1.7881393432617188e-07,
+      "batch_size": 32,
+      "latency": {
+        "p50_ms": 0.08479994721710682,
+        "p95_ms": 0.11406504781916732,
+        "p99_ms": 0.3519659978337588
+      },
+      "bytes": 6769997
+    }
+  },
+  "faiss": {
+    "items": 25585,
+    "queries": 1000,
+    "hnsw_build_seconds": 0.5830400001723319,
+    "scope": "unfiltered static catalog ANN agreement to exact FAISS; not recommendation relevance",
+    "results": {
+      "flat": {
+        "ann_recall@100": 1.0,
+        "latency": {
+          "p50_ms": 0.10169995948672295,
+          "p95_ms": 0.13139984803274274,
+          "p99_ms": 0.18742903135716912
+        }
+      },
+      "hnsw32": {
+        "ann_recall@100": 0.82075,
+        "latency": {
+          "p50_ms": 0.05470006726682186,
+          "p95_ms": 0.0879999715834856,
+          "p99_ms": 0.12120999163016676
+        }
+      },
+      "hnsw64": {
+        "ann_recall@100": 0.9369700000000001,
+        "latency": {
+          "p50_ms": 0.06480002775788307,
+          "p95_ms": 0.10480488417670131,
+          "p99_ms": 0.1307061780244112
+        }
+      },
+      "hnsw128": {
+        "ann_recall@100": 0.98349,
+        "latency": {
+          "p50_ms": 0.12395007070153952,
+          "p95_ms": 0.21331498865038145,
+          "p99_ms": 0.285269075538963
+        }
+      }
+    }
+  }
+}

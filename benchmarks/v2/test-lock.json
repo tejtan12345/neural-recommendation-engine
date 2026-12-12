@@ -1,0 +1,28 @@
+{
+  "selection": "hard-negative Transformer and neural ranker chosen using V2 validation before fresh test; V1 immutable; matched no-neural ranker and V1 comparator are fixed",
+  "sources": {
+    "src/recsys/data_v2.py": "077c70a5bfda4394d3cdc059e56b9cdc47c82356afd329653c738b17b21660fd",
+    "src/recsys/model_v2.py": "951a5d9e79a308da393e23c088dcc589d25e772cc6e216a3cbf3f11b052ea1d2",
+    "src/recsys/train_v2.py": "4e4046e05c94106da76a6d62435a91c58d9d787cf9437d32433266368e6b190b",
+    "src/recsys/finetune_v2.py": "83f4e90341d1d7465b89d090b3e6742aba994cb23a2be1cc637828a9454aa74e",
+    "src/recsys/eval_v2.py": "736e7d198b1bcab949d0c025ce43df52bdd2d555adf02b4e0ee8f786728be388",
+    "src/recsys/evaluate.py": "1cc42fc7cebf06b8c41a655c2a7494df51832c55f00d6b912cc321bab79be16a",
+    "src/recsys/ranking.py": "588de6c6f5b53606172439b8b7ce795b8ca91dbd78c4dd3c96f31cbd869d1daf",
+    "src/recsys/train.py": "5fbfbddd9bd5b7f73de8ae13ec46d25993c94a6e50e965a867d2d90238eae3ab",
+    "benchmarks/v2/split-manifest.json": "1388872e5639d3556fd0afa60fd5c769998bc0723129e24a579e0e89e1514bc3",
+    "benchmarks/v2/validation.json": "afa420eeef82a00c111c1e9736cb5212b88a67b465dd6adfb34cfe5be0057750"
+  },
+  "artifacts": {
+    "v2/prepared/events.npz": "850c091e2cc96f11b68c5cf251d9077fd0f4c81c5bcd4f72e903e5f44f1caa77",
+    "v2/prepared/text.npy": "8c076e1a7c6ab3478e46954283b23045f9d419a54d24bdfc6d29422b33031c71",
+    "v2/pooled/model.pt": "ef78f59738442bf5dbf95d9d95b79f1d36071e3898df6026535bc2e96485e6e4",
+    "v2/sequential/model.pt": "d436f64ba8a16c635bdf45680aacc31ab9d87830dd8d2d89aaa7b7002199fdb4",
+    "v2/hard/model.pt": "048e83992c99e8d13cda38a937617874297ff30e31348ccfe394e19bc56d8c73",
+    "v2/recent_ft/model.pt": "a0974ff74f167a09e85ad597a56584c7562cdc973593edc64f3399eae0f5cb87",
+    "v2/rankers/neural.json": "cdb432c4b2151f6423a7d7993def06dcee7315d2fec9e9047a97ad10cacc3309",
+    "v2/rankers/no_neural.json": "3c5c22b43a29948b452e70456bf208f71c8669821c1ce57a1416e8cc4626ee8d",
+    "model/model.pt": "891a22d64ccc42e6428533cdeb8db373262d123d4434b61c289b96a98a0d2947",
+    "ranker200/ranker.json": "bc0199f822537e7a95996103393c1dbe917ffd33740978fcee3741674ea6879a",
+    "prepared/events.npz": "1812f70b1a5fed2cd9f27d54f7f6e027f042f2b83973872cae655c99fe6ff97f"
+  }
+}

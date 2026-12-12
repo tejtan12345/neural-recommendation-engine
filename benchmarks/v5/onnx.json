@@ -1,0 +1,8 @@
+{
+  "scope": "raw logits batch32 CPU model inference; not HTTP or ranking latency",
+  "max_abs_error": 4.291534423828125e-06,
+  "batch": 32,
+  "p50_ms": 1.8590500003483612,
+  "p99_ms": 3.7201099977392005,
+  "bytes": 2194790
+}

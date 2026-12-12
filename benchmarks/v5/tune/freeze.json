@@ -1,0 +1,87 @@
+{
+  "manifest": {
+    "scope": "same conventional per-user timing as V4; fresh users excluded from V3/V4 tests; no global temporal claim",
+    "test_n": 768,
+    "excluded_users": 5218,
+    "test_sha256": "4b533299cb5b81b3d16e48f5beb0f0a54d703e260c47ce6746ac466e0efb372d",
+    "validation_n": 2000
+  },
+  "v4_val": 0.09825478753109101,
+  "selected": "trial3-epoch2",
+  "best_val": 0.10904418273220727,
+  "trials": [
+    {
+      "params": {
+        "lr": 0.0003,
+        "weight_decay": 1e-05
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 5.9412386219972255,
+          "ndcg10": 0.1065376173168616
+        },
+        {
+          "epoch": 2,
+          "loss": 5.9160283264840485,
+          "ndcg10": 0.10901277309570173
+        }
+      ]
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "weight_decay": 0.0001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 5.950854280192381,
+          "ndcg10": 0.10610696958851647
+        },
+        {
+          "epoch": 2,
+          "loss": 5.923207431841808,
+          "ndcg10": 0.108183309405529
+        }
+      ]
+    },
+    {
+      "params": {
+        "lr": 0.001,
+        "weight_decay": 1e-05
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 5.950852746416809,
+          "ndcg10": 0.10619693064032236
+        },
+        {
+          "epoch": 2,
+          "loss": 5.923205129659859,
+          "ndcg10": 0.1076174702117257
+        }
+      ]
+    },
+    {
+      "params": {
+        "lr": 0.0003,
+        "weight_decay": 0.0001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 5.941239168689509,
+          "ndcg10": 0.10639008694946825
+        },
+        {
+          "epoch": 2,
+          "loss": 5.916028253591744,
+          "ndcg10": 0.10904418273220727
+        }
+      ]
+    }
+  ],
+  "source_sha256": "03b418081d287761b9956b627b6bbfd280bea0a4ae6b3bb0696bd7da30b07452"
+}

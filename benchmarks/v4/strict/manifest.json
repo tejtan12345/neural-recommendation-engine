@@ -1,0 +1,24 @@
+{
+  "scope": "independent Amazon Musical Instruments; strict global positive chronology; first positive observation availability; 5-core selection bias",
+  "raw": 511836,
+  "positive": 437456,
+  "users": 57294,
+  "items": 24571,
+  "cutoffs": [
+    1588443655921,
+    1617678062148,
+    1650828230034,
+    1667777167881
+  ],
+  "val": 1500,
+  "test": [
+    2000,
+    2000
+  ],
+  "data_sha256": "e68320657122371f11839c3be69de0d0543bacebb0b1ede26d645724df19f87e",
+  "selection_sha256": [
+    "74ab88a215a486f38884a62ec9811648cd99e645ede47f7417bcbd4d82245ccd",
+    "0dad7ad0d8cb5fcad04a0b263c44f790eb56f23e88b4933a1939227a7c561548",
+    "7f2a296bfa9b0b309f630316e76f60e0f7d838db8617d0a78e615172155d1379"
+  ]
+}

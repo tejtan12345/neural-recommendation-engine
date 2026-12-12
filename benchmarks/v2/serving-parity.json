@@ -1,0 +1,6 @@
+{
+  "scope": "32 V2 validation replay queries, offline PyTorch/exact candidate ranker vs real HTTP ONNX/FAISS ranker",
+  "n": 32,
+  "exact_order_matches": 32,
+  "mean_top10_overlap": 1.0
+}

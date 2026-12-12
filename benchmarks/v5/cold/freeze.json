@@ -1,0 +1,120 @@
+{
+  "manifest": {
+    "scope": "cold-only retrieval among items never observed before 80% train cutoff; metadata static snapshot; test target item IDs disjoint from dev target IDs; exclude prior V1-V3 test users; actual product availability approximated by first positive review",
+    "train_cutoff": 1575732882262,
+    "warm_items": 20355,
+    "cold_items": 5230,
+    "dev_n": 2000,
+    "test_n": 220,
+    "test_distinct_items": 188,
+    "excluded_users": 20171,
+    "test_sha256": "ec380aa96cab2a20b4a6ba324741ec93e1b69859e2aa0cdeb5ba49e9e40d79c0"
+  },
+  "selected": {
+    "alpha": 10.0,
+    "weight": 0.25
+  },
+  "dev_trials": [
+    {
+      "alpha": 0.1,
+      "teacher_weight": 0.0,
+      "ndcg10": 0.0485528993205665
+    },
+    {
+      "alpha": 0.1,
+      "teacher_weight": 0.25,
+      "ndcg10": 0.04856456457322011
+    },
+    {
+      "alpha": 0.1,
+      "teacher_weight": 0.5,
+      "ndcg10": 0.04549859685376244
+    },
+    {
+      "alpha": 0.1,
+      "teacher_weight": 0.75,
+      "ndcg10": 0.03874133068888327
+    },
+    {
+      "alpha": 0.1,
+      "teacher_weight": 1.0,
+      "ndcg10": 0.026832831775701182
+    },
+    {
+      "alpha": 1.0,
+      "teacher_weight": 0.0,
+      "ndcg10": 0.0485528993205665
+    },
+    {
+      "alpha": 1.0,
+      "teacher_weight": 0.25,
+      "ndcg10": 0.04865710284818975
+    },
+    {
+      "alpha": 1.0,
+      "teacher_weight": 0.5,
+      "ndcg10": 0.044758938452863634
+    },
+    {
+      "alpha": 1.0,
+      "teacher_weight": 0.75,
+      "ndcg10": 0.036764294086546606
+    },
+    {
+      "alpha": 1.0,
+      "teacher_weight": 1.0,
+      "ndcg10": 0.026227723085405146
+    },
+    {
+      "alpha": 10.0,
+      "teacher_weight": 0.0,
+      "ndcg10": 0.0485528993205665
+    },
+    {
+      "alpha": 10.0,
+      "teacher_weight": 0.25,
+      "ndcg10": 0.04866567374581852
+    },
+    {
+      "alpha": 10.0,
+      "teacher_weight": 0.5,
+      "ndcg10": 0.04382858874047368
+    },
+    {
+      "alpha": 10.0,
+      "teacher_weight": 0.75,
+      "ndcg10": 0.03655414800708752
+    },
+    {
+      "alpha": 10.0,
+      "teacher_weight": 1.0,
+      "ndcg10": 0.023794268044960144
+    },
+    {
+      "alpha": 100.0,
+      "teacher_weight": 0.0,
+      "ndcg10": 0.0485528993205665
+    },
+    {
+      "alpha": 100.0,
+      "teacher_weight": 0.25,
+      "ndcg10": 0.04701181147695733
+    },
+    {
+      "alpha": 100.0,
+      "teacher_weight": 0.5,
+      "ndcg10": 0.04557629787605711
+    },
+    {
+      "alpha": 100.0,
+      "teacher_weight": 0.75,
+      "ndcg10": 0.03756079982687086
+    },
+    {
+      "alpha": 100.0,
+      "teacher_weight": 1.0,
+      "ndcg10": 0.02243997772382905
+    }
+  ],
+  "source_sha256": "95333c5428df020880bf9444f2b24e3093014ae0b259f08de78a6437d5534627"
+}

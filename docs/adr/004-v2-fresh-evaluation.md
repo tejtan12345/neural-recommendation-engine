@@ -1,0 +1,3 @@
+# ADR 004 — Fresh V2 temporal evaluation and marginal neural contribution
+
+Preserve all V1 artifacts. Move neural training cutoff from 70% to 80% of positive event chronology while keeping the final test cutoff unchanged, with separate ranker and validation windows. Exclude all V1 tested users from both V2 evaluated cohorts. Compare the old and new rankers on exactly the same fresh V2 query records; define common V2 warm/cold item groups. The controlled no-neural ranker retains non-neural lanes and independently chooses depth and trees on validation. Paired per-query bootstrap intervals quantify uncertainty. The standalone neural model and cold-user outcome are limitations, not successes.

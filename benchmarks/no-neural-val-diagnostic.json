@@ -1,0 +1,33 @@
+{
+  "scope": "post-hoc validation-only diagnostic; not a new test or a model selected for the frozen test",
+  "metrics": {
+    "all": {
+      "n": 3000,
+      "recall@10": 0.07366666666666667,
+      "recall@50": 0.17933333333333334,
+      "recall@100": 0.23966666666666667,
+      "ndcg@10": 0.042802851610691806,
+      "mrr@10": 0.0334287037037037,
+      "coverage@10": 818
+    },
+    "warm_items": {
+      "n": 1134,
+      "recall@10": 0.042328042328042326,
+      "recall@50": 0.1164021164021164,
+      "recall@100": 0.19929453262786595,
+      "ndcg@10": 0.01843184596758364,
+      "mrr@10": 0.01132947005962879,
+      "coverage@10": 460
+    },
+    "cold_items": {
+      "n": 1866,
+      "recall@10": 0.09271168274383708,
+      "recall@50": 0.21757770632368703,
+      "recall@100": 0.2642015005359057,
+      "ndcg@10": 0.05761352706582829,
+      "mrr@10": 0.046858784599942145,
+      "coverage@10": 659
+    }
+  },
+  "training_queries_with_retrieved_positive": 1382
+}

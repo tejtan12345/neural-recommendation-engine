@@ -1,0 +1,57 @@
+{
+  "raw_interactions": 814586,
+  "positive_unique_interactions": 654867,
+  "users": 93949,
+  "items": 25585,
+  "metadata_covered": 25584,
+  "train_items": 18025,
+  "train_users": 77179,
+  "cutoffs_ms": [
+    1536025701100,
+    1575732882262,
+    1625584506366
+  ],
+  "split_counts": {
+    "train": 458406,
+    "ranker": 65487,
+    "val": 65487,
+    "test": 65487
+  },
+  "eligible_one_per_user": {
+    "ranker": 16743,
+    "val": 15272,
+    "test": 11211
+  },
+  "selected": {
+    "ranker": 5000,
+    "ranker_cold": 1500,
+    "val": 3000,
+    "val_cold": 1500,
+    "test": 5000,
+    "test_cold": 1500
+  },
+  "selected_cold": {
+    "ranker": 1666,
+    "ranker_cold": 1500,
+    "val": 1866,
+    "val_cold": 1500,
+    "test": 4051,
+    "test_cold": 1500
+  },
+  "selection_sha256": {
+    "ranker": "8b9a39c715ece85b54c850a8ef26c54a67a8db25a68796d9b033020fe3b0bfbe",
+    "ranker_cold": "bda74d8e8ffc7605ab613ea08fb8a2465c3f2bc7bd0905c43134813f7d6399ee",
+    "val": "ea187a1b7943d52df573cdabb9d5834ec5b50b55f176bf594a8caabb7811b281",
+    "val_cold": "c428c675b4268374db49b14a3e4d4248547cf8fe181c250176c5ec21e7e5f119",
+    "test": "a6e654df30d90b350adfad0cfd0174a570a63cddc99488a3d6dfaec947205c3c",
+    "test_cold": "fc8fd03ec96fff2427229acb3a79059af3dfe9db4cf170110f942888ba7382fe"
+  },
+  "seconds": 4.526196300052106,
+  "limitations": [
+    "Publisher 5-core cohort selected on full period (selection bias).",
+    "Metadata is 2023 snapshot; historical state and true item launch times unavailable.",
+    "Only rating >=4; deduplicate first user-item event.",
+    "Availability proxy first observed positive strictly before target; exclude first-observation events.",
+    "Warm-user evaluation; user and item IDs known for indexing only; embedding IDs unseen at train mapped to UNK."
+  ]
+}

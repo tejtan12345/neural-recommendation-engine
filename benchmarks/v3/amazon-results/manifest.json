@@ -1,0 +1,19 @@
+{
+  "cuts": [
+    1536025701100,
+    1575732882262,
+    1625584506366,
+    1660500019744
+  ],
+  "val": 1200,
+  "test_windows": [
+    2500,
+    2500
+  ],
+  "excluded_prior_test_users": 12821,
+  "selection_sha256": [
+    "6384fd7642f48e0f46ebeaba0288e381d274aa44873c2ee6085a670f9225e32d",
+    "7b21b0306c7e64bb91ebf201a0af40d359cb401442fb7c4b4b6e87c248c910dc",
+    "cc6e978ba384f581e0fd2c8ac77c702953bf7beea13cb3b7c55950d788a72269"
+  ]
+}

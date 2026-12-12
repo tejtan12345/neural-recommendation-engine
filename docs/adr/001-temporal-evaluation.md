@@ -1,0 +1,2 @@
+# ADR 001 — Temporal split and availability
+Use global train/ranker/validation/test timestamps, prior-only histories including tied-timestamp exclusion, and first observed positive review as the availability proxy. Sampling warm users and source 5-core creates selection bias; static metadata may be future-relative. A random split or globally fit popularity would inflate metrics and obscure cold-target behavior. Keep frozen test set and expose those limitations.

@@ -1,0 +1,9 @@
+{
+  "tiny-overfit.json": "4d802ef12c7341b28b013ee0c9e0f270",
+  "matched-budget-diagnostic.json": "fea7c17fb1264993a093019de16ff34b",
+  "standard/freeze.json": "51c5791fbf2d4369b62ac83b7796957a",
+  "standard/paired.json": "0f874a8a06134b2fb224c5b7fc99b24d",
+  "strict/test.json": "6a2e52d035cb43b680289c434577fcb5",
+  "strict-seq/test.json": "bb48345117a94895b04b0d8e04b4a762",
+  "onnx.json": "25e860d1f96c4e1198d2753b4ff1a59f"
+}
