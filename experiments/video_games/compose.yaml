@@ -1,0 +1,12 @@
+services:
+  redis:
+    image: redis:7-alpine
+  api:
+    build: .
+    ports: ["127.0.0.1:8019:8000"]
+    environment:
+      REDIS_URL: redis://redis:6379
+    depends_on: [redis]
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./data/items.json:/app/data/items.json:ro
